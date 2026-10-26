@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "pages": [
+    "Contributing.md",
+    "Home.md",
+    "License.md",
+    "Setup.md",
+    "Testing.md",
+    "Usage.md",
+    "_Sidebar.md"
+  ]
+}
